@@ -1,0 +1,37 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:background="#000000">
+    <androidx.camera.view.PreviewView android:id="@+id/preview" android:layout_width="match_parent" android:layout_height="match_parent"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"
+        android:layout_gravity="bottom" android:paddingStart="20dp" android:paddingEnd="20dp" android:paddingBottom="28dp"
+        android:background="#99000000">
+        <TextView android:id="@+id/filterLabel" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="FILTRO: ORIGINAL" android:textColor="#FFFFFF" android:textSize="12sp" android:gravity="center" android:padding="8dp"/>
+        <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:scrollbars="none">
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="center" android:orientation="horizontal">
+                <Button android:id="@+id/filterOriginal" android:text="Original" style="@style/ModeButton"/>
+                <Button android:id="@+id/filterVivid" android:text="Vivo" style="@style/ModeButton"/>
+                <Button android:id="@+id/filterWarm" android:text="Quente" style="@style/ModeButton"/>
+                <Button android:id="@+id/filterCool" android:text="Frio" style="@style/ModeButton"/>
+                <Button android:id="@+id/filterDrama" android:text="Dramático" style="@style/ModeButton"/>
+            </LinearLayout>
+        </HorizontalScrollView>
+        <TextView android:id="@+id/modeLabel" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="FOTO" android:textColor="#FFFFFF" android:textStyle="bold" android:textSize="13sp" android:gravity="center" android:paddingTop="8dp" android:paddingBottom="8dp"/>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:orientation="horizontal">
+            <Button android:id="@+id/galleryButton" android:layout_width="64dp" android:layout_height="56dp" android:text="Fotos" android:textSize="10sp"/>
+            <Space android:layout_width="34dp" android:layout_height="1dp"/>
+            <ImageButton android:id="@+id/shutterButton" android:layout_width="76dp" android:layout_height="76dp"
+                android:background="@drawable/shutter_bg" android:contentDescription="Capturar"/>
+            <Space android:layout_width="34dp" android:layout_height="1dp"/>
+            <Button android:id="@+id/switchButton" android:layout_width="64dp" android:layout_height="56dp" android:text="Virar" android:textSize="10sp"/>
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:orientation="horizontal">
+            <Button android:id="@+id/photoMode" android:text="FOTO" style="@style/ModeButton"/>
+            <Button android:id="@+id/videoMode" android:text="VÍDEO" style="@style/ModeButton"/>
+            <Button android:id="@+id/slowMode" android:text="LENTA" style="@style/ModeButton"/>
+            <Button android:id="@+id/timeMode" android:text="TIME-LAPSE" style="@style/ModeButton"/>
+        </LinearLayout>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Zoom 1×  •  Flash automático disponível no aparelho"
+            android:textColor="#BBBBBB" android:textSize="10sp" android:gravity="center" android:paddingTop="6dp"/>
+    </LinearLayout>
+</FrameLayout>
